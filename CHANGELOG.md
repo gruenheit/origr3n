@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+- Favicon: additional inline SVG icon (sharp at any size); `favicon.ico` stays as fallback. The `#` at the end of the `data:` link keeps Shaarli from prefixing the theme path.
+
 ---
 
 ## [v1.2.3] — FAB Position Presets (2026-08-29)
