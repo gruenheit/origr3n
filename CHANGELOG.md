@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Changed
+- Bookmarklets: "Shaare link" and "Add Note" merged into one bookmarklet (selected text becomes the description; without a selection only the link is shared). Tracking and credential-like URL parameters (`utm_*`, `fbclid`, `token`, `sig` and similar) are removed before the URL is passed to Shaarli; the `#` fragment is kept.
 - Favicon: additional inline SVG icon (sharp at any size); `favicon.ico` stays as fallback. The `#` at the end of the `data:` link keeps Shaarli from prefixing the theme path.
 
 ---
