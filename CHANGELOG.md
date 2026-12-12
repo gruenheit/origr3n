@@ -8,15 +8,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+---
+
+## [v1.3.0] — Unified Bookmarklet (2026-12-12)
+
 ### Changed
 - Bookmarklets: "Shaare link" and "Add Note" merged into one bookmarklet (selected text becomes the description; without a selection only the link is shared). Tracking and credential-like URL parameters (`utm_*`, `fbclid`, `token`, `sig` and similar) are removed before the URL is passed to Shaarli; the `#` fragment is kept.
 - Favicon: additional inline SVG icon (sharp at any size); `favicon.ico` stays as fallback. The `#` at the end of the `data:` link keeps Shaarli from prefixing the theme path.
 
----
-
 ### Fixed
+- Bookmarklet: opens its window before any dialog (pop-up blockers), keeps fragment routes intact and no longer cuts emoji in half. Editor: no layout shift while the web font loads (`font-display: swap`).
 - Bookmarklet: query parameters are no longer re-encoded when a secret one is removed (`;`, `~`, `%20` and flags without a value stay as they were); the Shaarli window drops its `opener` link to the shared page; description and title are capped by their encoded length (about 6000 bytes), so Cyrillic or CJK text no longer produces an address the server rejects (HTTP 414). Found by a code review; template rendered with Shaarli's RainTPL class before release.
 - Bookmarklet: the filter for secret URL parameters missed camelCase names (`accessToken`, `clientSecret`) and compound keys (`x-api-key`, `google_api_key`, `user_pass`, `passwort`); it now splits camelCase, matches names ending in `apikey`/`accesskey`/`secretkey`/`privatekey` and knows `pass`, `passwort`, `kennwort`. Encoded names in the fragment (`#%74oken=`) are decoded before the check, and `user:password@` is removed from the shared address. Harmless names (`authorId`, `keyword`, `bypass`) stay. Found by a code review; template rendered with Shaarli's RainTPL class before release.
+
+---
 
 ## [v1.2.3] — FAB Position Presets (2026-08-29)
 
