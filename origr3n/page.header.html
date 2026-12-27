@@ -184,7 +184,7 @@
                value="{$search_term}"
                {/if}
         >
-        <button type="button" class="search-field-clear" data-clear="searchterm" aria-label="Eingabe leeren">&times;</button>
+        <button type="button" class="search-field-clear" data-clear="searchterm" data-i18n-label="clearInput" aria-label="Eingabe leeren">&times;</button>
       </div>
       <div class="search-field">
         <input type="text" name="searchtags" id="tagfilter_value" aria-label="{'Filter by tag'|t}" placeholder="{'Filter by tag'|t}"
@@ -194,11 +194,11 @@
         autocomplete="off" data-multiple data-autofirst data-minChars="1"
         data-list="{loop="$tags"}{$key|escape}, {/loop}"
         >
-        <button type="button" class="search-field-clear" data-clear="searchtags" aria-label="Eingabe leeren">&times;</button>
+        <button type="button" class="search-field-clear" data-clear="searchtags" data-i18n-label="clearInput" aria-label="Eingabe leeren">&times;</button>
       </div>
       <div class="search-overlay-actions">
         <button type="submit" class="search-button" aria-label="{'Search'|t}">
-          <i class="fa fa-search" aria-hidden="true"></i> suche
+          <i class="fa fa-search" aria-hidden="true"></i> {'Search'|t}
         </button>
       </div>
     </form>

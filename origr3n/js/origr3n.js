@@ -18,7 +18,7 @@
           shortcutMultiselect: 'Mehrfachauswahl', shortcutAddShaare: 'Neuen Shaare anlegen',
           shortcutClose: 'Schließen',
           shortcutHelp: 'Diese Übersicht', themeToggle: 'Hell/Dunkel-Umschalter',
-          filterButton: 'Filter', selectButton: 'Links auswählen' },
+          filterButton: 'Filter', selectButton: 'Links auswählen', clearInput: 'Eingabe leeren' },
     en: { selected: ' selected', selectAll: 'select all', selectNone: 'deselect all',
           del: 'Delete', pub: 'Public', priv: 'Private', cancel: 'Cancel',
           filterVisibility: 'Visibility', filterPrivate: 'Private',
@@ -29,7 +29,7 @@
           shortcutMultiselect: 'Multi-select', shortcutAddShaare: 'Create new shaare',
           shortcutClose: 'Close',
           shortcutHelp: 'This overview', themeToggle: 'Light/dark mode toggle',
-          filterButton: 'Filter', selectButton: 'Select links' }
+          filterButton: 'Filter', selectButton: 'Select links', clearInput: 'Clear input' }
   };
   var _t = _i18n[_lang] || _i18n.en;
 
@@ -419,6 +419,10 @@
     var panel = document.getElementById('shortcuts-help');
     if (!panel) return;
 
+    document.querySelectorAll('[data-i18n-label]').forEach(function (el) {
+      var label = _t[el.getAttribute('data-i18n-label')];
+      if (label) el.setAttribute('aria-label', label);
+    });
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var key = el.getAttribute('data-i18n');
       if (_t[key]) el.textContent = _t[key];

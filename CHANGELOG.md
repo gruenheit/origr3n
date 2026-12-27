@@ -10,6 +10,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [v1.3.1] — Label Fixes (2026-12-27)
+
+### Fixed
+- Search button and the clear/close button labels now follow the Shaarli language instead of always showing German.
+
+---
+
 ## [v1.3.0] — Unified Bookmarklet (2026-12-12)
 
 ### Changed
