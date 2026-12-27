@@ -1,960 +1,195 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shaarli + origr3n — Feature Showcase</title>
-  <meta name="description" content="Shaarli is a self-hosted bookmarking platform. Combined with the origr3n theme, it becomes a beautiful, keyboard-friendly knowledge tool.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTIgNDkyIj48Y2lyY2xlIGN4PSIyNDYiIGN5PSIyNDYiIHI9IjI0NiIgZmlsbD0iIzA5MGUwOSIvPjxwYXRoIGZpbGw9IiM3ZWI5MjgiIGQ9Ik0xMzEuNTYsMjQ2LjA0Yy00LjUtMTcuOTMtNS43MS0zNi41Ny0zLjYxLTU1LjQ0LDYuODYtNDUuMjksMzEuMjMtODQuNTUsNjguNjItMTEwLjQxLDQwLjYxLTI4LjA4LDkzLjA1LTM3Ljk2LDE0My44OS0yNy4xMSw3Mi41MSwxOC4zOSwxMjYuOTMsNzMuMzcsMTQ1LjQxLDE0Ny4wMyw4Ljk5LDM1LjgyLDguNjMsNzQuMi0xLjAzLDExMC45OS0xOC44LDYzLjExLTYxLjYxLDExMy43OS0xMjAuNTIsMTQyLjU4LTYxLjg3LDMwLjI0LTEzNS4yMywzMi43OS0yMDEuMjQsN0M4NS42OCw0MjguMzIsMjkuMzIsMzYyLjI0LDguNTUsMjc5LjQzYy0yMy4zNy05My4xMiwyLjgzLTE4OS4xMSw2OC40LTI1Ni43NUM4My40OSwyMi42OCw5MS42LDE0LjM4LDEwMC41OCw4Ljc0YzEuMzMtLjg0LDUuNjEtMi45Miw4LjIzLTEuNjMsMi4xNiwxLjA2LDMuNDQsNC4xOSwzLjgxLDUuNjl2LjAyYy45OCwzLjkxLTEuOSw5LTkuMjEsMTcuMDhDNzAuMjQsNjcuNiw0OS4wNiwxMDcuNTUsMzguNTcsMTUxLjEyYy04LjczLDM4LjQ4LTguMyw3OC44NCwxLjIyLDExNi43OCwyMi41OSw5MC4wNCw5MS4zOCwxNTUuNDMsMTc5LjU0LDE3MC42NSw1NS4yNSw4LjA2LDExMS4xOC02LjE2LDE1My41NC0zOSwzOC42Ni0yOS45Niw2Mi44Mi03My4xNCw2OC4wNC0xMjEuNTgsMS4zOC0xOC4wMS0uMTQtMzUuODYtNC40OC01My4xOC0xNi44OC02Ny4zLTcxLjczLTExMi4wMy0xMzYuNS0xMTEuMzMtMzQuNzIsMS42NC02OC40LDE4Ljc2LTg4LjA1LDQ0LjcyLTExLjY0LDE1LjM3LTIzLjg3LDQwLjczLTE2LjEsNzQuMzYsNS42OSwyMC45LDIwLjg0LDM5LjUyLDM4LjY3LDQ3LjYsMTMuNCw2LjA4LDI3LjMsNS45OSw0MC4xNy0uMjUsOS43NC01LjM0LDE5LjQtMTkuMDUsMTcuMS0yOC4yNC0uNjgtMi43LTIuMjgtNS4wMS00LjYzLTYuNjctMi41Ny0xLjQ1LTQuODctMS4xNy04LjA2LS44LTUuNzUuNjgtMTQuNDYsMS43LTIxLjk5LTkuMjgtMS4yNC0yLjEzLTIuMjgtNC42Ni0yLjk0LTcuMjctNC4yNy0xNy4wMyw4LjkyLTMzLjAzLDI0LjE2LTQwLjAzLDE1LjA3LTUuOTYsMzAuOC01LjIzLDQ1LjI5LDIuMjEsMTcuODIsOS4xNSwzMi4yNCwyOC4xNywzNy42Miw0OS42NC40NCwxLjc3LjgzLDMuNDgsMS4yMSw1LjY5LDMuNTcsMjYuOTYtNC40NSw1My4wNi0yMi42NSw3My4yOS0yMS4yNCwyMy42NC01NC4yNiwzNy4yMi04OC4zMSwzNi4zNS01Ny40My0zLjk2LTEwNC4xNi00NC40Mi0xMTguODctMTAzLjA2Ii8+PC9zdmc+">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" integrity="sha384-HphS8cQyN+eYiJ5PMbzShG6qZdRtvHPVLPkYb8JwMkmNgaIxrFVDhQe3jIbq3EZ2" crossorigin="anonymous">
-  <style>
-    @font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 300 700; font-display: swap;
-      src: url('fonts/Quicksand-latin-ext.woff2') format('woff2');
-      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 300 700; font-display: swap;
-      src: url('fonts/Quicksand-latin.woff2') format('woff2'); }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:          #090e09;
-      --surface:     #0d160d;
-      --surface-2:   #111e11;
-      --border:      rgba(60,130,30,.15);
-      --border-soft: rgba(60,130,30,.08);
-      --green:       #3d8e12;
-      --green-l:     #5aac28;
-      --green-text:  #6dba40;
-      --green-dim:   #122010;
-      --text-1:      #ffffff;
-      --text-2:      #c8c8c8;
-      --text-3:      #8a9a80;
-      --text-4:      #5a6850;
-      --link:        #6dba40;
-    }
-    :root[data-theme="light"] {
-      --bg:          #f2f7ef;
-      --surface:     #ffffff;
-      --surface-2:   #e8f0e4;
-      --border:      rgba(60,130,30,.25);
-      --border-soft: rgba(60,130,30,.12);
-      --green:       #3d8e12;
-      --green-l:     #3d8e12;
-      --green-text:  #2d7a08;
-      --green-dim:   #e4f0dc;
-      --text-1:      #0d1a08;
-      --text-2:      #243518;
-      --text-3:      #4a6035;
-      --text-4:      #7a9060;
-      --link:        #2d7a08;
-    }
-
-    body {
-      font-family: 'Quicksand', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text-2);
-      line-height: 1.7;
-      padding-bottom: 5rem;
-      transition: background .2s, color .2s;
-    }
-
-    a { color: var(--link); text-decoration: none; }
-    a:hover { color: var(--green-l); text-decoration: underline; }
-
-    /* ── TOP BAR ── */
-    .topbar {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 0 2rem;
-      height: 52px;
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .topbar-dot {
-      width: 9px; height: 9px;
-      background: var(--green-l);
-      border-radius: 50%;
-      box-shadow: 0 0 6px var(--green-l);
-      flex-shrink: 0;
-    }
-    .topbar-brand {
-      font-size: .92rem;
-      font-weight: 700;
-      color: var(--text-1);
-    }
-    .topbar-brand span { color: var(--green-text); }
-    .topbar-badge {
-      font-size: .65rem;
-      font-weight: 700;
-      background: var(--green-dim);
-      color: var(--green-text);
-      border: 1px solid rgba(109,186,64,.25);
-      padding: .1rem .55rem;
-      border-radius: 20px;
-    }
-    .topbar-sep { flex: 1; }
-    .topbar-lang {
-      font-size: .72rem;
-      font-weight: 600;
-      color: var(--text-3);
-    }
-    .topbar-lang a {
-      color: var(--text-3);
-      padding: .2rem .45rem;
-      border-radius: 4px;
-      transition: color .15s;
-    }
-    .topbar-lang a:hover { color: var(--green-text); text-decoration: none; }
-    .topbar-lang .active { color: var(--green-text); font-weight: 700; }
-    .toggle-btn {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: var(--text-3);
-      font-family: inherit;
-      font-size: .8rem;
-      padding: .28rem .65rem;
-      border-radius: 20px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: .35rem;
-      transition: border-color .15s, color .15s;
-    }
-    .toggle-btn:hover { border-color: var(--green-l); color: var(--green-text); }
-    .toggle-btn .mdi { font-size: .9rem; }
-
-    /* ── LAYOUT ── */
-    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 2rem; }
-
-    /* ── HERO ── */
-    .hero {
-      padding: 3.5rem 2rem 3rem;
-      border-bottom: 1px solid var(--border-soft);
-      max-width: 1060px;
-      margin: 0 auto;
-    }
-    .hero-eyebrow {
-      font-size: .72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .18em;
-      color: var(--green);
-      margin-bottom: .9rem;
-    }
-    .hero h1 {
-      font-size: 2.6rem;
-      font-weight: 700;
-      color: var(--text-1);
-      line-height: 1.15;
-      letter-spacing: -.03em;
-      margin-bottom: .9rem;
-    }
-    .hero h1 em { font-style: normal; color: var(--green-text); }
-    .hero-sub {
-      font-size: 1.05rem;
-      font-weight: 400;
-      color: var(--text-2);
-      max-width: 600px;
-      line-height: 1.75;
-      margin-bottom: 1.8rem;
-    }
-    .hero-cta { display: flex; gap: .75rem; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: .4rem;
-      font-family: inherit;
-      font-size: .86rem;
-      font-weight: 600;
-      padding: .55rem 1.2rem;
-      border-radius: 8px;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all .15s;
-      border: none;
-    }
-    .btn-primary { background: var(--green); color: #fff; }
-    .btn-primary:hover { background: var(--green-l); text-decoration: none; color: #fff; }
-    .btn-ghost {
-      background: transparent;
-      color: var(--text-2);
-      border: 1px solid var(--border);
-    }
-    .btn-ghost:hover { border-color: var(--green-l); color: var(--green-text); text-decoration: none; }
-
-    /* ── STATS ROW ── */
-    .stats {
-      display: flex;
-      gap: 2.5rem;
-      flex-wrap: wrap;
-      padding: 2rem 0;
-      border-bottom: 1px solid var(--border-soft);
-    }
-    .stat-item { display: flex; flex-direction: column; gap: .1rem; }
-    .stat-num {
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: var(--green-text);
-      line-height: 1;
-    }
-    .stat-label {
-      font-size: .72rem;
-      font-weight: 600;
-      color: var(--text-3);
-      text-transform: uppercase;
-      letter-spacing: .08em;
-    }
-
-    /* ── SECTIONS ── */
-    .section { padding: 2.5rem 0; border-bottom: 1px solid var(--border-soft); }
-    .section:last-of-type { border-bottom: none; }
-    .section-label {
-      font-size: .7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .18em;
-      color: var(--green);
-      margin-bottom: .5rem;
-    }
-    .section-title {
-      font-size: 1.55rem;
-      font-weight: 700;
-      color: var(--text-1);
-      letter-spacing: -.02em;
-      margin-bottom: .5rem;
-    }
-    .section-desc {
-      font-size: .9rem;
-      color: var(--text-3);
-      max-width: 620px;
-      line-height: 1.7;
-      margin-bottom: 1.8rem;
-    }
-
-    /* ── FEATURE GRID ── */
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: .9rem;
-    }
-    .feature-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.2rem 1.3rem;
-      transition: border-color .15s, background .15s;
-    }
-    .feature-card:hover {
-      border-color: var(--green-l);
-      background: var(--surface-2);
-    }
-    .fc-icon {
-      width: 36px; height: 36px;
-      background: var(--green-dim);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: .85rem;
-      color: var(--green-text);
-      font-size: 1.1rem;
-    }
-    .fc-title {
-      font-size: .9rem;
-      font-weight: 700;
-      color: var(--text-1);
-      margin-bottom: .4rem;
-    }
-    .fc-desc {
-      font-size: .81rem;
-      color: var(--text-3);
-      line-height: 1.65;
-    }
-
-    /* ── ORIGR3N DIVIDER ── */
-    .origr3n-divider {
-      display: flex;
-      align-items: center;
-      gap: 1.2rem;
-      padding: 2rem 0 .5rem;
-    }
-    .origr3n-divider::before,
-    .origr3n-divider::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-    .origr3n-pill {
-      font-size: .72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .15em;
-      color: var(--green-text);
-      background: var(--green-dim);
-      border: 1px solid rgba(109,186,64,.2);
-      padding: .3rem 1rem;
-      border-radius: 20px;
-      white-space: nowrap;
-    }
-
-    /* ── USE CASE GRID ── */
-    .usecase-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: .9rem;
-    }
-    .usecase-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.3rem;
-      display: flex;
-      flex-direction: column;
-      gap: .75rem;
-      transition: border-color .15s;
-    }
-    .usecase-card:hover { border-color: var(--green-l); }
-    .uc-top {
-      display: flex;
-      align-items: center;
-      gap: .7rem;
-    }
-    .uc-icon {
-      width: 34px; height: 34px;
-      background: var(--green-dim);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--green-text);
-      font-size: 1rem;
-      flex-shrink: 0;
-    }
-    .uc-title {
-      font-size: .88rem;
-      font-weight: 700;
-      color: var(--text-1);
-    }
-    .uc-quote {
-      font-size: .82rem;
-      color: var(--text-3);
-      line-height: 1.65;
-      font-style: italic;
-      border-left: 2px solid var(--green);
-      padding-left: .75rem;
-    }
-    .uc-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: .35rem;
-      margin-top: .25rem;
-    }
-    .uc-tag {
-      font-size: .65rem;
-      font-weight: 600;
-      color: var(--text-3);
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      padding: .1rem .5rem;
-      border-radius: 10px;
-    }
-
-    /* ── INTRO TEXT BOX ── */
-    .intro-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--green);
-      border-radius: 0 10px 10px 0;
-      padding: 1.2rem 1.5rem;
-      margin-bottom: 2rem;
-    }
-    .intro-box p {
-      font-size: .92rem;
-      color: var(--text-2);
-      line-height: 1.75;
-      margin-bottom: .6rem;
-    }
-    .intro-box p:last-child { margin-bottom: 0; }
-    .intro-box strong { color: var(--text-1); font-weight: 600; }
-
-    /* ── COMPARISON TABLE ── */
-    .comparison {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 2rem;
-      font-size: .84rem;
-    }
-    .comparison th {
-      text-align: left;
-      padding: .6rem .9rem;
-      font-size: .72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .1em;
-      color: var(--text-3);
-      border-bottom: 1px solid var(--border);
-    }
-    .comparison td {
-      padding: .65rem .9rem;
-      border-bottom: 1px solid var(--border-soft);
-      color: var(--text-2);
-      vertical-align: middle;
-    }
-    .comparison tr:last-child td { border-bottom: none; }
-    .comparison .check { color: var(--green-text); font-size: 1rem; }
-    .comparison .cross { color: var(--text-4); font-size: 1rem; }
-    .comparison .feature-name { font-weight: 600; color: var(--text-1); }
-
-    /* ── CTA BANNER ── */
-    .cta-banner {
-      background: var(--green-dim);
-      border: 1px solid rgba(109,186,64,.2);
-      border-radius: 12px;
-      padding: 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1.2rem;
-      margin-top: 1rem;
-    }
-    .cta-banner-text h3 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--text-1);
-      margin-bottom: .3rem;
-    }
-    .cta-banner-text p {
-      font-size: .84rem;
-      color: var(--text-3);
-    }
-    .cta-links { display: flex; gap: .6rem; flex-wrap: wrap; }
-
-    /* ── INSTALL BLOCK ── */
-    .install-block {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      margin-bottom: 1.5rem;
-    }
-    .install-tab {
-      background: var(--surface-2);
-      border-bottom: 1px solid var(--border);
-      padding: .55rem 1rem;
-      font-size: .72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .1em;
-      color: var(--text-3);
-    }
-    .install-code {
-      padding: 1rem 1.2rem;
-      font-family: 'JetBrains Mono', 'Fira Code', monospace;
-      font-size: .82rem;
-      color: var(--green-text);
-      line-height: 1.8;
-      white-space: pre;
-      overflow-x: auto;
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      margin-top: 3rem;
-      padding: 1.5rem 0 0;
-      border-top: 1px solid var(--border-soft);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-    .footer-left {
-      display: flex;
-      align-items: center;
-      gap: .5rem;
-      font-size: .75rem;
-      color: var(--text-4);
-    }
-    .footer-dot {
-      width: 7px; height: 7px;
-      background: var(--green);
-      border-radius: 50%;
-    }
-    .footer-links { display: flex; gap: 1.2rem; font-size: .75rem; }
-    .footer-links a { color: var(--text-3); }
-    .footer-links a:hover { color: var(--green-text); }
-
-    @media (max-width: 680px) {
-      .hero h1 { font-size: 1.9rem; }
-      .hero { padding: 2.5rem 1.5rem 2rem; }
-      .wrap { padding: 0 1.5rem; }
-      .topbar { padding: 0 1.5rem; }
-      .stats { gap: 1.5rem; }
-      .cta-banner { flex-direction: column; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light">
+<meta name="format-detection" content="telephone=no, date=no">
+<meta name="author" content="Christian Grünheit">
+<meta name="theme-color" content="#141414">
+<title>origr3n: a theme for Shaarli</title>
+<meta name="description" content="origr3n is a theme for Shaarli, the self-hosted link collection: Quicksand, forest green, light and dark, with a timeline and keyboard shortcuts.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="origr3n.gr3n.de">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="origr3n: a theme for Shaarli">
+<meta property="og:description" content="A theme for Shaarli, the self-hosted link collection.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OTIgNDkyIj4KICA8Y2lyY2xlIGN4PSIyNDYiIGN5PSIyNDYiIHI9IjI0NiIgZmlsbD0iIzA5MGUwOSIvPgogIDxwYXRoIGZpbGw9IiM3ZWI5MjgiIGQ9Ik0xMzEuNTYsMjQ2LjA0Yy00LjUtMTcuOTMtNS43MS0zNi41Ny0zLjYxLTU1LjQ0LDYuODYtNDUuMjksMzEuMjMtODQuNTUsNjguNjItMTEwLjQxLDQwLjYxLTI4LjA4LDkzLjA1LTM3Ljk2LDE0My44OS0yNy4xMSw3Mi41MSwxOC4zOSwxMjYuOTMsNzMuMzcsMTQ1LjQxLDE0Ny4wMyw4Ljk5LDM1LjgyLDguNjMsNzQuMi0xLjAzLDExMC45OS0xOC44LDYzLjExLTYxLjYxLDExMy43OS0xMjAuNTIsMTQyLjU4LTYxLjg3LDMwLjI0LTEzNS4yMywzMi43OS0yMDEuMjQsN0M4NS42OCw0MjguMzIsMjkuMzIsMzYyLjI0LDguNTUsMjc5LjQzLTE0LjgyLDE4Ni4zMSwxMC4zOCw5MC4zMiw3NS45NCwyMi42OGM2LjU1LTYuNywxNC42Ni0xNSwyMy42NC0yMC42NCwxLjMzLS44NCw1LjYxLTIuOTIsOC4yMy0xLjYzLDIuMTYsMS4wNiwzLjQ0LDQuMTksMy44MSw1LjY5di4wMmMuOTgsMy45MS0xLjksOS05LjIxLDE3LjA4LTMzLjE3LDM4LjctNTQuMzUsNzguNjUtNjQuODQsMTIyLjIyLTguNzMsMzguNDgtOC4zLDc4Ljg0LDEuMjIsMTE2Ljc4LDIyLjU5LDkwLjA0LDkxLjM4LDE1NS40MywxNzkuNTQsMTcwLjY1LDU1LjI1LDguMDYsMTExLjE4LTYuMTYsMTUzLjU0LTM5LDM4LjY2LTI5Ljk2LDYyLjgyLTczLjE0LDY4LjA0LTEyMS41OCwxLjM4LTE4LjAxLS4xNC0zNS44Ni00LjQ4LTUzLjE4LTE2Ljg4LTY3LjMtNzEuNzMtMTEyLjAzLTEzNi41LTExMS4zMy0zNC43MiwxLjY0LTY4LjQsMTguNzYtODguMDUsNDQuNzItMTEuNjQsMTUuMzctMjMuODcsNDAuNzMtMTYuMSw3NC4zNiw1LjY5LDIwLjksMjAuODQsMzkuNTIsMzguNjcsNDcuNiwxMy40LDYuMDgsMjcuMyw1Ljk5LDQwLjE3LS4yNSw5Ljc0LTUuMzQsMTkuNC0xOS4wNSwxNy4xLTI4LjI0LS42OC0yLjctMi4yOC01LjAxLTQuNjMtNi42Ny0yLjU3LTEuNDUtNC44Ny0xLjE3LTguMDYtLjgtNS43NS42OC0xNC40NiwxLjctMjEuOTktOS4yOC0xLjI0LTIuMTMtMi4yOC00LjY2LTIuOTQtNy4yNy00LjI3LTE3LjAzLDguOTItMzMuMDMsMjQuMTYtNDAuMDMsMTUuMDctNS45NiwzMC44LTUuMjMsNDUuMjksMi4yMSwxNy44Miw5LjE1LDMyLjI0LDI4LjE3LDM3LjYyLDQ5LjY0LjQ0LDEuNzcuODMsMy40OCwxLjIxLDUuNjksMy41NywyNi45Ni00LjQ1LDUzLjA2LTIyLjY1LDczLjI5LTIxLjI0LDIzLjY0LTU0LjI2LDM3LjIyLTg4LjMxLDM2LjM1LTU3LjQzLTMuOTYtMTA0LjE2LTQ0LjQyLTExOC44Ny0xMDMuMDYiLz4KPC9zdmc+Cg==">
+<script>try{var t=null;try{t=localStorage.getItem('origr3n-seite-theme')}catch(e){}if(t?t==='light':matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<style>
+@font-face{font-family:Quicksand;font-weight:300 700;font-display:swap;src:url(fonts/Quicksand-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF}
+@font-face{font-family:Quicksand;font-weight:300 700;font-display:swap;src:url(fonts/Quicksand-latin.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:400;font-display:swap;src:url(fonts/source-sans-3-400.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:700;font-display:swap;src:url(fonts/source-sans-3-700.woff2) format('woff2')}
+/* greys and radius taken from the theme itself (origr3n.css) */
+:root{--bg:#141414;--flaeche:#2a2a2a;--linie:#3a3a3a;--titel:#fff;--text:#c8c8c8;--leise:#9a9a9a;--gruen:#3d8e12;--link:#6dba40}
+:root[data-theme=light]{--bg:#f5f5f5;--flaeche:#fff;--linie:#d0d0d0;--titel:#1a1a1a;--text:#444;--leise:#686868;--link:#2f7a08}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.7 Quicksand,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+html.lesbar body,html.lesbar button{font-family:'Source Sans 3',system-ui,sans-serif}
+html.lesbar body{line-height:1.8}
+.watermark{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:72vmin;height:72vmin;opacity:.03;pointer-events:none;z-index:0;color:#7eb928}
+:root[data-theme=light] .watermark{color:#3d7a10}
+.rahmen{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2{color:var(--titel);font-weight:600;line-height:1.25;margin:0}
+html.lesbar h1,html.lesbar h2{font-weight:700}
+h1{font-size:clamp(2.2rem,6vw,3.4rem)}
+h2{font-size:1.5rem;margin-bottom:.7rem}
+p{margin:0 0 1rem;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+.kopf{display:flex;justify-content:flex-end;gap:8px;padding:16px 0}
+.sprache{margin-right:auto;align-self:center}
+.rund{width:38px;height:38px;border-radius:50%;border:1px solid var(--linie);background:var(--flaeche);color:var(--text);cursor:pointer;display:grid;place-items:center;font:600 .85rem Quicksand,sans-serif;padding:0}
+.rund:hover,.rund[aria-pressed=true]{border-color:var(--gruen)}
+.rund svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mond,:root[data-theme=light] .sonne{display:none}:root[data-theme=light] .mond{display:block}
+.auftakt p{font-size:1.2rem;margin:.8rem 0 1.8rem}
+.tasten{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tasten button{font:600 1rem Quicksand,sans-serif;color:var(--text);background:none;border:1px solid var(--linie);border-radius:6px;min-height:42px;padding:4px 14px;cursor:pointer}
+.tasten button:hover{border-color:var(--gruen)}
+.tasten button[aria-pressed=true]{background:var(--gruen);border-color:var(--gruen);color:#fff}
+kbd{font:600 .9em ui-monospace,Menlo,monospace;border:1px solid currentColor;border-radius:4px;padding:0 .4em;margin-left:.4em;opacity:.85}
+figure{margin:0 0 4.5rem}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--linie);border-radius:6px;background:var(--flaeche)}
+figcaption{color:var(--leise);font-size:.92rem;margin-top:.7rem;max-width:70ch}
+section{margin:0 0 4rem}
+dl{margin:0;max-width:820px}
+dl div{display:grid;grid-template-columns:200px 1fr;gap:4px 28px;padding:.75rem 0;border-top:1px solid var(--linie)}
+dt{color:var(--titel);font-weight:600}
+dd{margin:0}
+pre{background:var(--flaeche);border:1px solid var(--linie);border-radius:6px;padding:16px 18px;overflow-x:auto;font:.92rem/1.7 ui-monospace,Menlo,monospace;color:var(--titel);max-width:820px;margin:0 0 1rem}
+footer{position:relative;z-index:1;text-align:center;color:var(--leise);font-size:.8rem;padding:48px 24px 32px}
+footer a{color:inherit}
+@media(max-width:700px){body{font-size:1rem}.rahmen{padding:0 18px}.auftakt p{font-size:1.08rem}dl div{grid-template-columns:1fr}.nur-breit{display:none}.tasten kbd{display:none}figure img{max-width:390px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style id="anker-eingebettet">
+h2[id],h3[id],section[id]{scroll-margin-top:5rem}
+a.anker{margin-left:.45em;font-weight:400;text-decoration:none;color:inherit;white-space:nowrap}
+a.anker{opacity:0;transition:opacity .15s}
+a.anker svg{vertical-align:-.08em}
+a.anker svg{opacity:.5;transition:opacity .15s}
+h2:hover>a.anker,h3:hover>a.anker{opacity:.8;transition:opacity .3s ease .6s}
+a.anker:hover svg,a.anker:focus-visible svg{opacity:1}
+a.anker:focus-visible{opacity:.8;transition-delay:0s;outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+a.anker[data-ok] svg{display:none}
+a.anker[data-ok]::after{content:"Link kopiert";font-size:.7em;letter-spacing:.02em}
+:root:lang(en) a.anker[data-ok]::after{content:"Link copied"}
+a.anker[data-ok]{opacity:.85}
+@media (hover:none){a.anker{opacity:.3;padding:.45em .55em;margin:-.45em -.1em -.45em .1em!important}a.anker svg{opacity:1}}
+@media (prefers-reduced-motion:reduce){a.anker,a.anker svg,a.anker::after{transition-duration:0s}h2:hover>a.anker,h3:hover>a.anker{transition:opacity 0s ease .6s!important}}
+@media print{a.anker{display:none}}
+</style>
 </head>
 <body>
-
-<nav class="topbar">
-  <div class="topbar-dot"></div>
-  <span class="topbar-brand">Shaarli <span>+ origr3n</span></span>
-  <span class="topbar-badge">v1.1.1</span>
-  <div class="topbar-sep"></div>
-  <div class="topbar-lang">
-    <a href="./shaarli-showcase-de.html">DE</a>
-    <span style="color:var(--text-4);margin:0 .2rem">/</span>
-    <span class="active">EN</span>
-  </div>
-  <button class="toggle-btn" id="themeToggle">
-    <i class="mdi mdi-weather-night"></i>
-    <span id="themeLabel">Light</span>
-  </button>
-</nav>
-
-<section class="hero">
-  <div class="hero-eyebrow">Feature Showcase · 2026</div>
-  <h1>Your links.<br><em>Your server.</em></h1>
-  <p class="hero-sub">
-    Shaarli runs on your own server, no database required, no cloud dependency. The <strong>origr3n</strong> theme makes daily use noticeably better — faster search, a dark mode that's actually done right, and a handful of small things you'll miss once they're gone.
-  </p>
-  <div class="hero-cta">
-    <a class="btn btn-primary" href="https://github.com/gruenheit/origr3n" target="_blank">
-      <i class="mdi mdi-github"></i> origr3n on GitHub
-    </a>
-    <a class="btn btn-ghost" href="https://8cy.de/?searchtags=demo+" target="_blank">
-      <i class="mdi mdi-play-circle-outline"></i> Live instance
-    </a>
-    <a class="btn btn-ghost" href="https://github.com/shaarli/Shaarli" target="_blank">
-      <i class="mdi mdi-open-in-new"></i> Shaarli Project
-    </a>
-  </div>
-</section>
-
-<div class="wrap">
-
-  <div class="stats">
-    <div class="stat-item">
-      <span class="stat-num">12</span>
-      <span class="stat-label">Core Features</span>
-    </div>
-    <div class="stat-item">
-      <span class="stat-num">11</span>
-      <span class="stat-label">origr3n Enhancements</span>
-    </div>
-    <div class="stat-item">
-      <span class="stat-num">0</span>
-      <span class="stat-label">Databases required</span>
-    </div>
-    <div class="stat-item">
-      <span class="stat-num">100%</span>
-      <span class="stat-label">Self-Hosted</span>
-    </div>
-    <div class="stat-item">
-      <span class="stat-num">DE/EN</span>
-      <span class="stat-label">i18n Support</span>
-    </div>
-  </div>
-
-  <section class="section">
-    <div class="section-label">What is Shaarli?</div>
-    <div class="section-title">The bookmark platform for independent thinkers</div>
-
-    <div class="intro-box">
-      <p>
-        <strong>Shaarli</strong> runs on your own server. No database, no cloud, no registration. One PHP file. All data in a flat file. Backup: copy one file. Migration: move one file. That's it.
-      </p>
-      <p>
-        What sets it apart from cloud services: your data stays exactly where you put it — on your own server, with no dependency on US-based providers. No third party to trust. No service that can be shut down tomorrow. There's a full <strong>REST API</strong>, per-tag RSS feeds, and per-link privacy controls. The project has been running for over a decade — not because someone monetizes it, but because people still use it.
-      </p>
-      <p>
-        The <strong>origr3n</strong> theme adds a proper dark mode, keyboard shortcuts, smart tag autocomplete, and a few other things the default theme left out — without touching any of the parts that make Shaarli worth using in the first place.
-      </p>
-    </div>
-
-    <div class="feature-grid">
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-bookmark-plus-outline"></i></div>
-        <div class="fc-title">Save Bookmarks</div>
-        <div class="fc-desc">Capture URLs with title, description and tags in seconds. Mark each link individually as private or public — granular, not all-or-nothing.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-tag-multiple-outline"></i></div>
-        <div class="fc-title">Flexible Tag System</div>
-        <div class="fc-desc">Tags instead of rigid folder hierarchies. The tag cloud shows your focus areas at a glance. Combine multiple tags and a search term simultaneously.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-magnify"></i></div>
-        <div class="fc-title">Full-Text Search</div>
-        <div class="fc-desc">Searches titles, descriptions and tags simultaneously. Results are instant — no loading screens, no delays, even with thousands of bookmarks.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-lock-open-outline"></i></div>
-        <div class="fc-title">Private or Public</div>
-        <div class="fc-desc">Each link on its own: private or public. Private links are only visible after login — your personal notebook alongside your public feed.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-image-multiple-outline"></i></div>
-        <div class="fc-title">Picture wall</div>
-        <div class="fc-desc">All links with a thumbnail as a visual gallery. Perfect for design inspiration, reference collections, or anything where the image tells more than the URL.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-calendar-today-outline"></i></div>
-        <div class="fc-title">Daily View</div>
-        <div class="fc-desc">A day-by-day overview of all saved links. A clean overview by date for anyone who adds links regularly.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-rss"></i></div>
-        <div class="fc-title">RSS/Atom Feeds</div>
-        <div class="fc-desc">Subscribe to any tag view, search result, or the full list as a machine-readable feed. Connect feed readers, newsletter tools and aggregators directly.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-api"></i></div>
-        <div class="fc-title">REST API</div>
-        <div class="fc-desc">Full CRUD API for programmatically managing links. Build browser extensions, CLI shortcuts, and automation workflows without depending on the UI.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-puzzle-outline"></i></div>
-        <div class="fc-title">Plugin System</div>
-        <div class="fc-desc">Markdown rendering, QR code generator, thumbnail preview and more. Official and community plugins extend Shaarli's behavior — Shaarli itself stays untouched.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-swap-horizontal"></i></div>
-        <div class="fc-title">Import &amp; Export</div>
-        <div class="fc-desc">Netscape Bookmark Format for direct import from Chrome, Firefox and Pocket. Migrate from Pinboard and other services without data loss.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-database-off-outline"></i></div>
-        <div class="fc-title">No Database</div>
-        <div class="fc-desc">All data in a single flat file. No MySQL, no Redis, no overhead. One file to back up, one file to move — nothing more.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-server-outline"></i></div>
-        <div class="fc-title">Your data, your server</div>
-        <div class="fc-desc">Your server, your rules — no US cloud, no third-party service. Your bookmarks never leave your own server. From a data sovereignty standpoint: full control, no compliance compromises. Runs on any PHP-capable web server from PHP 7.4 onwards.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="origr3n-divider">
-      <span class="origr3n-pill">origr3n makes the difference</span>
-    </div>
-
-    <div class="section-label" style="margin-top:1.5rem">origr3n Theme</div>
-    <div class="section-title">Where origr3n actually makes a difference</div>
-    <div class="section-desc">
-      Not all of it is visible at first glance. Some of it you will notice when you use something else.
-    </div>
-
-    <div class="feature-grid">
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-weather-night"></i></div>
-        <div class="fc-title">Deep Forest Dark Theme</div>
-        <div class="fc-desc">Not an inverted color scheme. The contrasts are where they belong — text legible, UI elements distinct, without the eye strain that creeps in after ten minutes.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-theme-light-dark"></i></div>
-        <div class="fc-title">Light/Dark Toggle</div>
-        <div class="fc-desc">Manual switching or following the system preference. Your choice is stored in the browser — it's correct on the next visit without any configuration.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-magnify-plus-outline"></i></div>
-        <div class="fc-title">Search Overlay + / Shortcut</div>
-        <div class="fc-desc">Press <kbd style="background:var(--surface-2);border:1px solid var(--border);padding:.1rem .4rem;border-radius:4px;font-size:.78rem">/</kbd> to open the search overlay from anywhere on the page. No scrolling, no mouse clicks required.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-auto-fix"></i></div>
-        <div class="fc-title">Tag Autocomplete</div>
-        <div class="fc-desc">Awesomplete suggests from your own tag library as you type. No "linux" and "Linux" and "linux-2" accumulating over time. Your tags stay consistent.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-view-grid-outline"></i></div>
-        <div class="fc-title">Optimized Picwall</div>
-        <div class="fc-desc">Exactly 8 tiles per row with optimized spacing, centered last row. Visually balanced across all screen widths without manual configuration.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-shield-check-outline"></i></div>
-        <div class="fc-title">Status Badges</div>
-        <div class="fc-desc">Private and pinned status live in the card footer, not next to the title. If you want to see what's private, you see it. If you're just browsing, it stays out of the way.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-plus-circle-outline"></i></div>
-        <div class="fc-title">Quick access — add a link</div>
-        <div class="fc-desc">The + button is always visible on the link list without being distracting. Add a new link without navigating through the menu — straight from browse mode.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-emoticon-sad-outline"></i></div>
-        <div class="fc-title">No search results — communicated clearly</div>
-        <div class="fc-desc">No results — a contextual message and illustration instead of a blank page.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-translate"></i></div>
-        <div class="fc-title">i18n — Language Detection</div>
-        <div class="fc-desc">Dynamic UI strings follow the browser's language setting. German and English built-in, more languages easily added — without rebuilding the theme.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-format-text"></i></div>
-        <div class="fc-title">Quicksand Typography</div>
-        <div class="fc-desc">Quicksand is the author's favourite font — and will stay that way. Bundled locally under the SIL Open Font License — no CDN, no external connections.</div>
-      </div>
-      <div class="feature-card">
-        <div class="fc-icon"><i class="mdi mdi-timeline-clock-outline"></i></div>
-        <div class="fc-title">Timeline View</div>
-        <div class="fc-desc">One click puts date separators between link cards. Useful when you want to see what you saved last Tuesday. The setting is persistent.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-label">Shaarli vs. Alternatives</div>
-    <div class="section-title">Why self-host your bookmarks?</div>
-    <div class="section-desc">
-      Commercial alternatives come with trade-offs. Here's how Shaarli compares.
-    </div>
-
-    <table class="comparison">
-      <thead>
-        <tr>
-          <th>Feature</th>
-          <th>Shaarli + origr3n</th>
-          <th>Pocket</th>
-          <th>Pinboard</th>
-          <th>Browser Bookmarks</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="feature-name">No data tracking</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-minus cross"></i></td>
-        </tr>
-        <tr>
-          <td class="feature-name">Free forever</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-minus cross"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-        </tr>
-        <tr>
-          <td class="feature-name">REST API</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-        </tr>
-        <tr>
-          <td class="feature-name">RSS feeds per tag</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-        </tr>
-        <tr>
-          <td class="feature-name">No database required</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-        </tr>
-        <tr>
-          <td class="feature-name">Own server</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-        </tr>
-        <tr>
-          <td class="feature-name">Beautiful dark theme</td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-check check"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-          <td><i class="mdi mdi-close cross"></i></td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section class="section">
-    <div class="section-label">Use Cases</div>
-    <div class="section-title">Who uses Shaarli — and how?</div>
-    <div class="section-desc">
-      Shaarli does one thing: save links. But there are a lot of different reasons to do that.
-    </div>
-
-    <div class="usecase-grid">
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-brain"></i></div>
-          <div class="uc-title">Personal Knowledge Base</div>
-        </div>
-        <div class="uc-quote">“Everything goes in here. Articles, docs, tabs I can't close. At some point I'll need it again — and I'll find it.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Tags</span>
-          <span class="uc-tag">Full-Text Search</span>
-          <span class="uc-tag">No Expiry</span>
-        </div>
-      </div>
-
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-clock-outline"></i></div>
-          <div class="uc-title">Read-Later Queue</div>
-        </div>
-        <div class="uc-quote">“Drop it in, mark private, move on. No app, no account. When I have time I search the tag — it's all there.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Private</span>
-          <span class="uc-tag">Tag: read-later</span>
-          <span class="uc-tag">Mobile</span>
-        </div>
-      </div>
-
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-newspaper-variant-outline"></i></div>
-          <div class="uc-title">Curated Link Feed</div>
-        </div>
-        <div class="uc-quote">“I post links I actually found worth reading. No newsletter, no signup form. If you want to follow along, take the RSS.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Public</span>
-          <span class="uc-tag">RSS</span>
-          <span class="uc-tag">Descriptions</span>
-        </div>
-      </div>
-
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-code-braces"></i></div>
-          <div class="uc-title">Developer Resources</div>
-        </div>
-        <div class="uc-quote">“Repos, docs, that Stack Overflow thread that explained the weird thing from two years ago. With the right tags, search finds it. Even when you can't remember what you titled it.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Tags</span>
-          <span class="uc-tag">API</span>
-          <span class="uc-tag">Browser Extension</span>
-        </div>
-      </div>
-
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-shield-lock-outline"></i></div>
-          <div class="uc-title">Privacy-First Pocket Alternative</div>
-        </div>
-        <div class="uc-quote">“No account, no tracking, no 'we've updated our privacy policy'. My reading list lives on my server — and stays there.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Self-Hosted</span>
-          <span class="uc-tag">No Tracking</span>
-          <span class="uc-tag">Import from Pocket</span>
-        </div>
-      </div>
-
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-cart-outline"></i></div>
-          <div class="uc-title">Wishlist — buy or wait</div>
-        </div>
-        <div class="uc-quote">“Before I buy something, the link goes in here first. Sometimes a week, sometimes three months — always within reach.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Private</span>
-          <span class="uc-tag">Tags</span>
-          <span class="uc-tag">No expiry</span>
-        </div>
-      </div>
-
-      <div class="usecase-card">
-        <div class="uc-top">
-          <div class="uc-icon"><i class="mdi mdi-pencil-outline"></i></div>
-          <div class="uc-title">Blog Research</div>
-        </div>
-        <div class="uc-quote">“One tag per draft. Everything I find goes in. By the time I sit down to write, the context is already there.”</div>
-        <div class="uc-tags">
-          <span class="uc-tag">Tags</span>
-          <span class="uc-tag">Private</span>
-          <span class="uc-tag">Markdown</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-label">Getting Started</div>
-    <div class="section-title">Install origr3n in minutes</div>
-    <div class="section-desc">origr3n works with Shaarli v0.12.0 or later. The Quicksand font is bundled locally — no internet connection required after installation.</div>
-
-    <div class="install-block">
-      <div class="install-tab">Installation</div>
-      <div class="install-code"># 1. Download origr3n into your Shaarli themes directory
-cd /path/to/shaarli/tpl
-git clone https://github.com/gruenheit/origr3n.git origr3n
-
-# 2. In Shaarli admin panel → Tools → Theme → select "origr3n"
-
-# 3. Recommended plugins: markdown, addlink_toolbar</div>
-    </div>
-
-    <div class="cta-banner">
-      <div class="cta-banner-text">
-        <h3>Ready to try it?</h3>
-        <p>origr3n is open source under the MIT License. Quicksand font bundled under SIL OFL.</p>
-      </div>
-      <div class="cta-links">
-        <a class="btn btn-primary" href="https://github.com/gruenheit/origr3n" target="_blank">
-          <i class="mdi mdi-github"></i> Get origr3n
-        </a>
-        <a class="btn btn-ghost" href="https://github.com/shaarli/Shaarli" target="_blank">
-          <i class="mdi mdi-open-in-new"></i> Get Shaarli
-        </a>
-        <a class="btn btn-ghost" href="./shaarli-showcase-de.html">
-          <i class="mdi mdi-translate"></i> Deutsche Version
-        </a>
-      </div>
-    </div>
-
-    <footer>
-      <div class="footer-left">
-        <div class="footer-dot"></div>
-        <span>origr3n v1.1.1 · Shaarli Theme · christian grünheit · 2026</span>
-      </div>
-      <div class="footer-links">
-        <a href="https://github.com/gruenheit/origr3n" target="_blank">GitHub</a>
-        <a href="https://github.com/shaarli/Shaarli" target="_blank">Shaarli</a>
-        <a href="https://gruenheit.github.io/origr3n/shaarli-showcase-de.html" target="_blank">Showcase DE</a>
-        <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html">Datenschutz</a>
-      </div>
-    </footer>
-  </section>
-
+<svg class="watermark" viewBox="0 0 492 492" aria-hidden="true"><path fill="currentColor" d="M131.56,246.04c-4.5-17.93-5.71-36.57-3.61-55.44,6.86-45.29,31.23-84.55,68.62-110.41,40.61-28.08,93.05-37.96,143.89-27.11,72.51,18.39,126.93,73.37,145.41,147.03,8.99,35.82,8.63,74.2-1.03,110.99-18.8,63.11-61.61,113.79-120.52,142.58-61.87,30.24-135.23,32.79-201.24,7C85.68,428.32,29.32,362.24,8.55,279.43-14.82,186.31,10.38,90.32,75.94,22.68c6.55-6.7,14.66-15,23.64-20.64,1.33-.84,5.61-2.92,8.23-1.63,2.16,1.06,3.44,4.19,3.81,5.69v.02c.98,3.91-1.9,9-9.21,17.08-33.17,38.7-54.35,78.65-64.84,122.22-8.73,38.48-8.3,78.84,1.22,116.78,22.59,90.04,91.38,155.43,179.54,170.65,55.25,8.06,111.18-6.16,153.54-39,38.66-29.96,62.82-73.14,68.04-121.58,1.38-18.01-.14-35.86-4.48-53.18-16.88-67.3-71.73-112.03-136.5-111.33-34.72,1.64-68.4,18.76-88.05,44.72-11.64,15.37-23.87,40.73-16.1,74.36,5.69,20.9,20.84,39.52,38.67,47.6,13.4,6.08,27.3,5.99,40.17-.25,9.74-5.34,19.4-19.05,17.1-28.24-.68-2.7-2.28-5.01-4.63-6.67-2.57-1.45-4.87-1.17-8.06-.8-5.75.68-14.46,1.7-21.99-9.28-1.24-2.13-2.28-4.66-2.94-7.27-4.27-17.03,8.92-33.03,24.16-40.03,15.07-5.96,30.8-5.23,45.29,2.21,17.82,9.15,32.24,28.17,37.62,49.64.44,1.77.83,3.48,1.21,5.69,3.57,26.96-4.45,53.06-22.65,73.29-21.24,23.64-54.26,37.22-88.31,36.35-57.43-3.96-104.16-44.42-118.87-103.06"/></svg>
+<div class="rahmen">
+<div class="kopf">
+<a class="sprache" href="shaarli-showcase-de.html" lang="de" hreflang="de">Deutsch</a>
+<button class="rund" id="aa" type="button" aria-pressed="false" aria-label="Easy-to-read font" title="Easy-to-read font">Aa</button>
+<button class="rund" id="tg" type="button" aria-label="Switch light/dark" title="Light/dark">
+<svg class="sonne" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="mond" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
 </div>
-
+<header class="auftakt">
+<h1>origr3n</h1>
+<p>A theme for <a href="https://github.com/shaarli/Shaarli">Shaarli</a>, the link collection on your own server.</p>
+</header>
+<main>
+<div class="tasten" role="group" aria-label="Choose a view">
+<button type="button" data-a="liste" aria-pressed="true">Link list</button>
+<button type="button" data-a="suche" aria-pressed="false">Search<kbd>/</kbd></button>
+<button type="button" data-a="zeitstrahl" aria-pressed="false">Timeline<kbd>d</kbd></button>
+<button type="button" data-a="tasten" aria-pressed="false" class="nur-breit">Shortcuts<kbd>?</kbd></button>
+</div>
+<figure>
+<picture><source id="schmal" media="(max-width:700px)" srcset="bilder/en/liste-handy-dunkel.webp" width="780" height="1440"><img id="bild" src="bilder/en/liste-dunkel.webp" width="2560" height="1640" alt="Link list in origr3n"></picture>
+<figcaption><span id="was" aria-live="polite">The link list, with tags and date at the bottom of each card.</span> <span class="nur-breit">The keys work here as they do in the theme.</span> Taken on <a href="https://8cy.de">8cy.de</a>, with sample links.</figcaption>
+</figure>
+<section>
+<h2 id="s1">Why it exists<a class="anker" href="#s1" aria-label="Link to this section"><svg viewBox="0 0 24 24" width="0.85em" height="0.85em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg></a></h2>
+<p>Shaarli was one of the first services I ran on my own infrastructure. For a long time I used <a href="https://github.com/kalvn/Shaarli-Material">Shaarli-Material</a> by kalvn as my theme, which is well maintained and widely used. Over the years I adapted it, and developed it further, to the point where I could no longer apply updates cleanly.</p>
+<p>So I built my own, based on Shaarli’s default theme.</p>
+</section>
+<section>
+<h2 id="s2">What the theme does<a class="anker" href="#s2" aria-label="Link to this section"><svg viewBox="0 0 24 24" width="0.85em" height="0.85em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg></a></h2>
+<dl>
+<div><dt>Light and dark</dt><dd>Follows the system or the switch in the header. Your choice is stored in the browser.</dd></div>
+<div><dt>Search</dt><dd>Combine text and tag in one window, with suggestions from your own tags.</dd></div>
+<div><dt>Timeline</dt><dd>Separates the links by day, permanently if you like.</dd></div>
+<div><dt>Private links</dt><dd>Carry an orange stripe, so you can spot them in the list.</dd></div>
+<div><dt>Select several</dt><dd>Click links in the list, then delete them, publish them or make them private together.</dd></div>
+<div><dt>New link</dt><dd>Right-click the round plus button to move it to any corner.</dd></div>
+<div><dt>Language</dt><dd>German and English, depending on your Shaarli setting.</dd></div>
+<div><dt>Font</dt><dd>Quicksand. It ships with the theme and is not loaded from Google.</dd></div>
+</dl>
+</section>
+<section>
+<h2 id="s3">Installation<a class="anker" href="#s3" aria-label="Link to this section"><svg viewBox="0 0 24 24" width="0.85em" height="0.85em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg></a></h2>
+<p>For Shaarli 0.16.3 or later. The theme is in the <code>origr3n</code> subfolder of the repository; only that folder belongs in <code>tpl/</code>:</p>
+<pre>git clone https://github.com/gruenheit/origr3n.git
+cp -r origr3n/origr3n /path/to/shaarli/tpl/</pre>
+<p>Then select the <code>origr3n</code> theme in Shaarli under “Tools”.</p>
+<p><a href="https://github.com/gruenheit/origr3n">Source code and changelog on GitHub</a>, MIT license.</p>
+</section>
+</main>
+</div>
+<footer>origr3n 1.3.0 · Christian Grünheit · <a href="impressum.html">Legal notice</a> · <a href="datenschutz.html">Privacy</a></footer>
 <script>
-  const html = document.documentElement;
-  const btn = document.getElementById('themeToggle');
-  const lbl = document.getElementById('themeLabel');
-  const saved = localStorage.getItem('origr3n-theme');
-  if (saved) html.setAttribute('data-theme', saved);
-
-  function updateBtn() {
-    const dark = html.getAttribute('data-theme') !== 'light';
-    btn.querySelector('.mdi').className = 'mdi mdi-' + (dark ? 'weather-night' : 'white-balance-sunny');
-    lbl.textContent = dark ? 'Light' : 'Dark';
-  }
-  updateBtn();
-
-  btn.addEventListener('click', () => {
-    const next = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    html.setAttribute('data-theme', next);
-    localStorage.setItem('origr3n-theme', next);
-    updateBtn();
-  });
+(function(){
+var r=document.documentElement,$=function(i){return document.getElementById(i)},a='liste';
+var T={liste:'The link list, with tags and date at the bottom of each card.',suche:'Search sits on top of the list and opens with the / key.',zeitstrahl:'The timeline separates the links by day.',tasten:'The list of keyboard shortcuts.'};
+function merke(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function lies(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function zeige(){var h=r.getAttribute('data-theme')==='light'?'hell':'dunkel';
+$('bild').src='bilder/en/'+a+'-'+h+'.webp';$('schmal').srcset='bilder/en/'+(a==='tasten'?'liste':a)+'-handy-'+h+'.webp';
+$('bild').alt=T[a];if($('was').textContent!==T[a])$('was').textContent=T[a];
+document.querySelectorAll('[data-a]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.a===a)})}
+function wahl(n){a=(a===n&&n!=='liste')?'liste':n;zeige()}
+document.querySelectorAll('[data-a]').forEach(function(b){b.addEventListener('click',function(){wahl(b.dataset.a)})});
+document.addEventListener('keydown',function(e){if(e.ctrlKey||e.metaKey||e.altKey)return;
+var n={'/':'suche',d:'zeitstrahl','?':'tasten'}[e.key];if(e.key==='Escape')n='liste';if(!n||(n==='tasten'&&matchMedia('(max-width:700px)').matches))return;e.preventDefault();wahl(n)});
+$('tg').addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.setAttribute('data-theme',n);merke('origr3n-seite-theme',n);zeige()});
+function lesbar(an){r.classList.toggle('lesbar',an);$('aa').setAttribute('aria-pressed',an);merke('origr3n-seite-lesbar',an?'1':'0')}
+$('aa').addEventListener('click',function(){lesbar(!r.classList.contains('lesbar'))});
+if(lies('origr3n-seite-lesbar')==='1')lesbar(true);
+zeige();
+})();
 </script>
-
+<script id="anker-eingebettet-js">
+// Klick auf das Kettensymbol neben einer Überschrift: Adresse mit Anker in die Zwischenablage legen.
+// Ohne Skript bleibt es ein normaler Link auf den Abschnitt (die Adresse steht dann in der Adressleiste).
+(function () {
+  // Aussagekräftiger Name je Symbol für Screenreader: „Link zu Abschnitt „Überschrift““ statt überall derselbe Text.
+  // Englische Seiten (<html lang="en">) bekommen den Namen auf Englisch.
+  try {
+    var en = /^en/i.test(document.documentElement.lang || '');
+    var links = document.querySelectorAll('h2 > a.anker, h3 > a.anker');
+    for (var i = 0; i < links.length; i++) {
+      var h = links[i].parentNode.cloneNode(true);
+      var x = h.querySelector('a.anker');
+      if (x) h.removeChild(x);
+      var t = (h.textContent || '').replace(/\s+/g, ' ').trim();
+      if (t) links[i].setAttribute('aria-label', en ? 'Link to section \u201c' + t + '\u201d' : 'Link zu Abschnitt \u201e' + t + '\u201c');
+    }
+  } catch (err) { /* der feste Text aus dem HTML bleibt */ }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a.anker') : null;
+    if (!a) return;
+    var url = location.origin + location.pathname + a.getAttribute('href');
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          a.setAttribute('data-ok', '1');
+          setTimeout(function () { a.removeAttribute('data-ok'); }, 1600);
+        }, function () {});
+      }
+    } catch (err) { /* der normale Link-Sprung genügt */ }
+  });
+})();
+</script>
 </body>
 </html>

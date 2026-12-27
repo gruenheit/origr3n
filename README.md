@@ -11,12 +11,11 @@ A clean, opinionated [Shaarli](https://github.com/shaarli/Shaarli) theme built o
 
 ---
 
-## Feature Showcase
+## Showcase
 
-Not sure what Shaarli can do — or why origr3n makes it better?
+See the theme in light and dark, with search, timeline and keyboard shortcuts:
 
-**[→ Full Feature Showcase (EN)](https://gruenheit.github.io/origr3n/)** — 12 core features, 11 origr3n enhancements, 7 use cases, comparison table and quick-start guide.  
-**[→ Feature-Showcase (DE)](https://gruenheit.github.io/origr3n/shaarli-showcase-de.html)** — Deutschsprachige Version.
+**[English](https://origr3n.gr3n.de/)** · **[Deutsch](https://origr3n.gr3n.de/shaarli-showcase-de.html)**
 
 ---
 
